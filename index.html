@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Area Character Counter</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<main class="card">
+  <h1>Character Counter</h1>
+  <p class="sub">Type something below — counts update live as you type.</p>
+  <textarea id="text" rows="7" placeholder="Start typing here... (maximum 280 characters)"></textarea>
+  <div class="bar-wrap"><div id="bar"></div></div>
+  <div class="stats">
+    <div><strong id="chars">0</strong><span>Characters</span></div>
+    <div><strong id="words">0</strong><span>Words</span></div>
+    <div><strong id="remaining">280</strong><span>Remaining</span></div>
+  </div>
+  <p id="warning" class="warning"></p>
+  <button id="clear">Clear Text</button>
+</main>
+<script src="script.js"></script>
+</body></html>
